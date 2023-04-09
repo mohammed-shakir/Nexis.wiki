@@ -145,4 +145,4 @@ Future<void> fetchData() async {
 }
 ```
 
-Following these best practices will help ensure that the project is well-organized, maintainable, and of high quality. By adhering to these guidelines, all contributors will be able to collaborate effectively and create a successful application.
+Following these best practices will help ensure that the project is well-organized, maintainable, and of high quality.
